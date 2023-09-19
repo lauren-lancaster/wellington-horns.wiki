@@ -4,6 +4,7 @@ Welcome to the welly-horns wiki!
 
 MVP
 This website will display upcoming events (held in a database). Users can email the host to RSVP. There will be a page of resources (static).
+I will use Firebase for the server side and Chakra UI for the design
 
 Extra
 1. There will be role based access. The admin can log in to update events, see who has RSVPd to which events, and send group emails to those people.
